@@ -1,0 +1,67 @@
+---
+import BaseLayout from "@layouts/BaseLayout.astro";
+import data from "@content/meses.yml";
+
+---
+
+<BaseLayout>
+  <div id="faculty-sec" style="margin-top: 16px;">
+    <div class="container set-pad">
+      <div class="row text-center">
+        <div
+          class="col-lg-8 col-lg-offset-2 col-md-8 col-sm-8 col-md-offset-2 col-sm-offset-2"
+        >
+          <h1
+            data-scroll-reveal="enter from the bottom after 0.1s"
+            class="header-line"
+          >
+            Español - Gwurayu 
+          </h1>
+          <div class="faculty-div" style="padding: 0px;">
+            <h3>Meses</h3>
+            <hr />
+          </div>
+        </div>
+      </div>
+
+      <div class="row">
+        <div
+          class="col-lg-4 col-md-4 col-sm-4"
+          data-scroll-reveal="enter from the bottom after 0.4s"
+        >
+          
+        {data.meses.map( (item) => (
+<div class="faculty-div faculty-div1">
+            <h4>{item.es}</h4>
+            =
+            <h4>{item.gw}</h4>
+          </div>
+        ))}
+        
+        </div>
+      </div>
+    </div>
+  </div>
+</BaseLayout>
+
+<style>
+  .faculty-div1 {
+    display: flex;
+    justify-content: space-center;
+    padding: 0px 10px;
+    margin: 0px;
+    gap: 10px;
+  }
+
+  .faculty-div1 > h4 {
+    margin: 0px;
+  }
+
+  .faculty-div1 > :nth-child(2) {
+    font-weight: 500;
+  }
+
+  #faculty-sec{
+    min-height: 100dvh;
+  }
+</style>

@@ -1,0 +1,1 @@
+convierte a un array de yml el siguiente contenido csv, quiero que utilices es para espanol y gw para el otro

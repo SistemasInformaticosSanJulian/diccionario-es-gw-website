@@ -1,0 +1,70 @@
+﻿---
+import BaseLayout from "@layouts/BaseLayout.astro";
+---
+<BaseLayout>
+  <div class="home-sec" id="home">
+    <div class="overlay">
+      <div class="container">
+        <div class="row text-center">
+          <div class="col-lg-12 col-md-12 col-sm-12">
+            <div class="flexslider set-flexi" id="main-section">
+              <ul class="slides move-me">
+                <li>
+                  <h3>Diccionario</h3>
+                  <h1>Español - Gwurayu</h1>
+                  <a href="/es" class="btn btn-info btn-lg"> Español </a>
+                  <a href="/gw" class="btn btn-success btn-lg"> Gwurayu </a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div style="margin-top: 16px; margin-bottom: 32px;"
+    data-scroll-reveal="enter from the bottom after 0.5s"
+  >
+    <div class="col-sm-12">
+      <div style="padding: 15px;">
+        <div style="display: flex; gap: 16px; justify-content: center;">
+          <div class="form-group">
+            <input
+              id="inp-search"
+              type="text"
+              class="form-control"
+              required="required"
+              placeholder="Buscar palabra en español"
+              style="min-width: 250px;"
+            />
+          </div>
+          <div class="form-group">
+            <button
+            id="btn-search"
+            type="submit"
+            class="btn btn-info btn-md">
+              Buscar
+              </button>
+          </div>
+        </div>
+        <div id="out-search">
+
+        </div>
+      </div>
+    </div>
+  </div>
+
+</BaseLayout>
+
+<style>
+  h1 {
+    font-size: 32px;
+  }
+
+  h3 {
+    font-size: 22px;
+  }
+</style>
+
+<script src="../scripts/base.ts"></script>

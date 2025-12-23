@@ -1,0 +1,38 @@
+---
+import Navbar from "@components/Navbar.astro";
+---
+
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, maximum-scale=1"
+    />
+    <meta name="description" content="" />
+    <meta name="author" content="" />
+    <title>Diccionario Español - Gwurayu</title>
+    <link href="/assets/css/bootstrap.css" rel="stylesheet" />
+    <link href="/assets/css/font-awesome.min.css" rel="stylesheet" />
+    <link href="/assets/css/flexslider.css" rel="stylesheet" />
+    <link href="/assets/css/style.css" rel="stylesheet" />
+    <link
+      href="https://fonts.googleapis.com/css?family=Open+Sans:400,700,300"
+      rel="stylesheet"
+      type="text/css"
+    />
+  </head>
+  <body>
+    <Navbar />
+    
+    <slot />
+
+    <script src="/assets/js/jquery-1.10.2.js" is:inline></script>
+    <script src="/assets/js/bootstrap.js" is:inline></script>
+    <script src="/assets/js/jquery.flexslider.js" is:inline></script>
+    <script src="/assets/js/scrollReveal.js" is:inline></script>
+    <script src="/assets/js/jquery.easing.min.js" is:inline></script>
+    <script src="/assets/js/custom.js" is:inline></script>
+  </body>
+</html>
